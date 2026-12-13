@@ -1,0 +1,27 @@
+# Repozytorium obejmuje finalną instrukcję i skonfigurowany projekt.
+/*
+!/.gitignore
+!/README.md
+!/CMakeLists.txt
+!/dependencies.lock
+!/esp_ot_custom_config.h
+!/partitions.csv
+!/sdkconfig
+!/sdkconfig.defaults
+
+!/main/
+/main/**
+!/main/CMakeLists.txt
+!/main/esp_ot_cli.c
+!/main/esp_ot_config.h
+!/main/idf_component.yml
+
+# Opcjonalny pakiet do wgrania poleceniem esptool z README.md.
+!/firmware/
+/firmware/**
+!/firmware/flash_args
+!/firmware/esp_ot_cli.bin
+!/firmware/bootloader/
+!/firmware/bootloader/bootloader.bin
+!/firmware/partition_table/
+!/firmware/partition_table/partition-table.bin
